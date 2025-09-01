@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Blah
+comment1.params=s\ ch1\ ch2
+comment1.target=void\ Joystring(java.lang.String,\ char,\ char)
+comment2.params=s1
+comment2.target=void\ Joystring(java.lang.String)
+comment3.params=s2\ s3
+comment3.target=void\ Joystring(java.lang.String,\ java.lang.String)
+numComments=4
